@@ -3,7 +3,7 @@
 The 151 cargo ships and tankers that slowed off San Pedro Bay between 1 and 15 September 2021, from ship tracking
 (AIS), each followed to the harbour. 51 waited more than a week before they entered it. The longest wait was 20 days.
 
-![The funnel: a timeline of ships above the map, each line joining one rope along the way in, opening into a band where they waited](visuals/hero_16x9.jpg)
+![The funnel: a timeline of ships under the map, each line rising over the sea into one rope along the way in, opening into a band where they waited](visuals/hero_16x9.jpg)
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each ship on the day it first
 slowed off the coast, as tall as the ship is long, its line running into one rope along the way in, as wide as the
@@ -34,7 +34,7 @@ Open the example: https://app.plotlay.io/?example=la-ship-queue
   `Entered the harbour`, `Days waiting`, `Length m` (AIS length overall), `Type`, `Draft m` (as reported), `Gate`,
   `Port` (by longitude, coarse), `Waited at lon` / `Waited at lat` (the median stopped position outside).
 - `data/way-in.geojson`: the median track (160 km, lng-lat) from the open sea to a Long Beach berth through Queens
-  Gate, the median waiting position, and the two gates with their widths. The picture uses it from 100 km out.
+  Gate, the median waiting position, and the two gates with their widths. The picture uses its last 50 km, from the open sea south-west of Palos Verdes.
 - `data/funnel-records.csv`: the records as the funnel drew them, with each line's colour.
 - `visuals/`: the funnel at 16:9 (PNG and SVG) and 1:1, and the ring chart.
 - `METHOD.md`: how the visits, waits, gates and way in were worked out, the checks against reports at the time,
