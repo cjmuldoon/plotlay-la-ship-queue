@@ -3,14 +3,14 @@
 The 151 cargo ships and tankers that slowed off San Pedro Bay between 1 and 15 September 2021, from ship tracking
 (AIS), each followed to the harbour. 51 waited more than a week before they entered it. The longest wait was 20 days.
 
-![The funnel: a timeline of ships under the map, each line rising over the sea into one rope along the way in, opening into a band where they waited](visuals/hero_16x9.jpg)
+![The funnel: a timeline of ships under the map, each thread rising over the sea into one rope that pours into a glass off the coast, its level the ships waiting, then out through Queens Gate to a histogram of days waited](visuals/hero_16x9.jpg)
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each ship on the day it first
-slowed off the coast, as tall as the ship is long, its line a thin thread running into one rope along the way in,
-coloured by the days it waited and a little wider for a longer ship. Off the coast the rope opens into a band where
-the threads come loose (short waits straight through the middle, the longest wandering and looping out to the edges)
-and closes again through Queens Gate, 530 m wide. The coast, places and way in are to scale;
-the bundle and the band are schematic.
+slowed off the coast, as tall as the ship is long. Its thread, coloured by the days it waited, runs along the way in
+and pours into a glass off the coast, where it stays as a thin layer until the ship entered the harbour. The glass's
+level is the ships waiting: 53 as the last ship arrived, 54 at most. Each ship that got in leaves by the spout through
+Queens Gate, 530 m wide, and drops into a histogram of days waited by the port. The coast, places and way in are to
+scale; the bundle and the glass are schematic.
 
 Showcase: https://www.getplotlay.com/showcase/la-ship-queue/
 Open the example: https://app.plotlay.io/?example=la-ship-queue
@@ -46,7 +46,7 @@ Open the example: https://app.plotlay.io/?example=la-ship-queue
 - A wait is time under 3 knots outside the breakwater. AIS here is from shore receivers, so ships far out can drop
   out of the data, and a gap of over 12 hours ends a waiting run.
 - AIS does not tell container ships from other cargo ships.
-- 11 ships have no length: they are in the counts but not in the bars and rope.
+- 11 ships have no length: they are in the counts but not in the bars and threads.
 
 ## Sources and licences
 
