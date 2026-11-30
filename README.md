@@ -6,9 +6,10 @@ The 151 cargo ships and tankers that slowed off San Pedro Bay between 1 and 15 S
 ![The funnel: a timeline of ships under the map, each line rising over the sea into one rope along the way in, opening into a band where they waited](visuals/hero_16x9.jpg)
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each ship on the day it first
-slowed off the coast, as tall as the ship is long, its line running into one rope along the way in, as wide as the
-ship and coloured by the days it waited. Off the coast the rope opens into a band (short waits in the middle, the
-longest at the edges) and closes again through Queens Gate, 530 m wide. The coast, places and way in are to scale;
+slowed off the coast, as tall as the ship is long, its line running into one rope along the way in, coloured by
+the days it waited. In the rope the ships run as 11 separate strands, about 13 ships to a strand, short waits in the
+middle. Off the coast the rope opens into a band where each ship has its own line, as wide as the ship is long (short
+waits in the middle, the longest at the edges) and closes again through Queens Gate, 530 m wide. The coast, places and way in are to scale;
 the bundle and the band are schematic.
 
 Showcase: https://www.getplotlay.com/showcase/la-ship-queue/
