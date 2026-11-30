@@ -3,14 +3,14 @@
 The 151 cargo ships and tankers that slowed off San Pedro Bay between 1 and 15 September 2021, from ship tracking
 (AIS), each followed to the harbour. 51 waited more than a week before they entered it. The longest wait was 20 days.
 
-![The funnel: a timeline of ships under the map, each thread rising over the sea into one rope that pours into a glass off the coast, its level the ships waiting, then out through Queens Gate to a histogram of days waited](visuals/hero_16x9.jpg)
+![The funnel: a timeline of ships under the map, each thread rising into a chart of the ships waiting off the coast, then on as one rope through Queens Gate](visuals/hero_16x9.jpg)
 
 Made in [Plotlay](https://www.getplotlay.com)'s Analysis as a funnel chart: a bar for each ship on the day it first
-slowed off the coast, as tall as the ship is long. Its thread, coloured by the days it waited, runs along the way in
-and pours into a glass off the coast, where it stays as a thin layer until the ship entered the harbour. The glass's
-level is the ships waiting: 53 as the last ship arrived, 54 at most. Each ship that got in leaves by the spout through
-Queens Gate, 530 m wide, and drops into a histogram of days waited by the port. The coast, places and way in are to
-scale; the bundle and the glass are schematic.
+slowed off the coast, as tall as the ship is long. Its thread, coloured by the days it waited, lands in a chart of the
+ships waiting off the coast at the moment the ship slowed, and the ship counts in it until it entered the harbour; then
+the threads run on as one rope along the way in, through Queens Gate, 530 m wide. The queue grew all fortnight: 54 at
+once at its highest, 53 still waiting as the last ship arrived. The coast, places and way in are to scale; the bundle
+is schematic.
 
 Showcase: https://www.getplotlay.com/showcase/la-ship-queue/
 Open the example: https://app.plotlay.io/?example=la-ship-queue
